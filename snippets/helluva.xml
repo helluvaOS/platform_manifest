@@ -64,7 +64,8 @@
   <project path="packages/apps/helluvaSystemUI" name="platform_packages_apps_helluvaSystemUI" remote="github/helluvaOS" />
   <project path="packages/apps/helluvaWallpapers" name="platform_packages_apps_helluvaWallpapers" remote="github/helluvaOS" />
 
-  <project path="vendor/gms" name="platform_vendor_gms" groups="vendor" remote="gitlab/helluvaOS" clone-depth="1" />
+  <!-- Only the generator. It makes the Google files from a Pixel image. A build without them is a complete AOSP system. -->
+  <project path="vendor/gms" name="platform_vendor_gms" groups="vendor" remote="github/helluvaOS" />
   <project path="vendor/helluva" name="platform_vendor_helluva" groups="vendor" remote="github/helluvaOS" />
 
   <!-- vendor/helluva/config/sepolicy.mk needs this. AOSP has it only on main since Android 17. -->
