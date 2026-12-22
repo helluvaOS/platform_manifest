@@ -55,6 +55,15 @@
   <project path="packages/apps/Launcher3" name="platform_packages_apps_Launcher3" groups="pdk-fs,sysui-studio,pdk-cw-tvc" remote="github/helluvaOS" />
   <project path="packages/apps/Settings" name="platform_packages_apps_Settings" groups="pdk-fs,pdk-cw-tvc,sysui-studio" remote="github/helluvaOS" />
 <!--  <project path="packages/apps/helluvaUpdater" name="platform_packages_apps_helluvaUpdater" groups="pdk-fs" remote="github/helluvaOS" /> -->
+
+  <!-- The features of helluvaOS. A path below an AOSP app is necessary: the library of this app is visible only there. -->
+  <project path="frameworks/libs/helluvaAccessory" name="platform_frameworks_libs_helluvaAccessory" remote="github/helluvaOS" />
+  <project path="frameworks/libs/helluvaDepth" name="platform_frameworks_libs_helluvaDepth" remote="github/helluvaOS" />
+  <project path="packages/apps/Settings/helluva" name="platform_packages_apps_helluvaSettings" remote="github/helluvaOS" />
+  <project path="packages/apps/ThemePicker/helluva" name="platform_packages_apps_helluvaThemePicker" remote="github/helluvaOS" />
+  <project path="packages/apps/helluvaSystemUI" name="platform_packages_apps_helluvaSystemUI" remote="github/helluvaOS" />
+  <project path="packages/apps/helluvaWallpapers" name="platform_packages_apps_helluvaWallpapers" remote="github/helluvaOS" />
+
   <project path="vendor/gms" name="platform_vendor_gms" groups="vendor" remote="gitlab/helluvaOS" clone-depth="1" />
   <project path="vendor/helluva" name="platform_vendor_helluva" groups="vendor" remote="github/helluvaOS" />
 
