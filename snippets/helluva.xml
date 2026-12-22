@@ -30,6 +30,7 @@
           revision="refs/heads/Crimson" />
 
   <!-- ものを削除 -->
+  <remove-project name="platform/bootable/recovery" />
   <remove-project name="platform/build" />
   <remove-project name="platform/frameworks/base" />
   <remove-project name="platform/frameworks/native" />
@@ -44,6 +45,7 @@
     <linkfile src="target" dest="build/target" />
     <linkfile src="tools" dest="build/tools" />
   </project>
+  <project path="bootable/recovery" name="platform_bootable_recovery" groups="pdk" remote="github/helluvaOS" />
   <project path="frameworks/base" name="platform_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="github/helluvaOS" />
   <project path="frameworks/native" name="platform_frameworks_native" groups="pdk,sysui-studio" remote="github/helluvaOS" />
 <!--  <project path="packages/apps/helluvaUpdater" name="platform_packages_apps_helluvaUpdater" groups="pdk-fs" remote="github/helluvaOS" /> -->
