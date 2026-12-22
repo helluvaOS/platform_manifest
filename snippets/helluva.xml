@@ -33,7 +33,10 @@
   <remove-project name="platform/bootable/recovery" />
   <remove-project name="platform/build" />
   <remove-project name="platform/frameworks/base" />
+  <remove-project name="platform/frameworks/libs/systemui" />
   <remove-project name="platform/frameworks/native" />
+  <remove-project name="platform/packages/apps/Launcher3" />
+  <remove-project name="platform/packages/apps/Settings" />
 
   <!-- helluvaOSのスタート -->
   <project path="build/make" name="platform_build" groups="pdk,sysui-studio" remote="github/helluvaOS" >
@@ -47,7 +50,10 @@
   </project>
   <project path="bootable/recovery" name="platform_bootable_recovery" groups="pdk" remote="github/helluvaOS" />
   <project path="frameworks/base" name="platform_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="github/helluvaOS" />
+  <project path="frameworks/libs/systemui" name="platform_frameworks_libs_systemui" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="github/helluvaOS" />
   <project path="frameworks/native" name="platform_frameworks_native" groups="pdk,sysui-studio" remote="github/helluvaOS" />
+  <project path="packages/apps/Launcher3" name="platform_packages_apps_Launcher3" groups="pdk-fs,sysui-studio,pdk-cw-tvc" remote="github/helluvaOS" />
+  <project path="packages/apps/Settings" name="platform_packages_apps_Settings" groups="pdk-fs,pdk-cw-tvc,sysui-studio" remote="github/helluvaOS" />
 <!--  <project path="packages/apps/helluvaUpdater" name="platform_packages_apps_helluvaUpdater" groups="pdk-fs" remote="github/helluvaOS" /> -->
   <project path="vendor/gms" name="platform_vendor_gms" groups="vendor" remote="gitlab/helluvaOS" clone-depth="1" />
   <project path="vendor/helluva" name="platform_vendor_helluva" groups="vendor" remote="github/helluvaOS" />
