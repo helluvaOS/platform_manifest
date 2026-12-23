@@ -17,10 +17,8 @@
  */
 -->
 <manifest>
-  <!-- Qualcomm SM8550 platform. A device manifest includes it. -->
   <project path="device/qcom/sepolicy" name="device_qcom_sepolicy" groups="qcom" remote="github/helluvaOS" />
   <project path="device/qcom/sepolicy_vndr/sm8550" name="device_qcom_sepolicy_vndr" groups="qcom" remote="github/helluvaOS" />
-  <!-- pd-mapper and other stock libraries link to libjson -->
   <project path="external/json-c" name="external_json-c" groups="qcom" remote="github/helluvaOS" />
   <project path="hardware/google/pixel" name="hardware_google_pixel" groups="qcom" remote="github/helluvaOS" />
   <project path="hardware/qcom-caf/bootctrl" name="hardware_qcom_bootctrl" groups="qcom" remote="github/helluvaOS" />
