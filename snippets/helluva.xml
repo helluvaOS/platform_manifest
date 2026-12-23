@@ -69,6 +69,9 @@
   <project path="packages/apps/helluvaSystemUI" name="platform_packages_apps_helluvaSystemUI" remote="github/helluvaOS" />
   <project path="packages/apps/helluvaWallpapers" name="platform_packages_apps_helluvaWallpapers" remote="github/helluvaOS" />
 
+  <!-- The Google apps, ready to build. This repository is private: ask the project for access to our GitLab, and add your
+       SSH key there. Use this package on each device, and do not add another one. The branch Crimson is for older releases. -->
+  <project path="vendor/gms" name="platform_vendor_gms" revision="refs/heads/Crimson-17" groups="vendor" remote="gitlab/helluvaOS" />
   <project path="vendor/helluva" name="platform_vendor_helluva" groups="vendor" remote="github/helluvaOS" />
 
   <!-- vendor/helluva/config/sepolicy.mk needs this. AOSP has it only on main since Android 17. -->
